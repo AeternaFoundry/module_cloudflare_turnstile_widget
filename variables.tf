@@ -9,8 +9,13 @@ Required:
 Optional:
     - bot_fight_mode
     - clearance_level
+    - direction
     - ephemeral_id
+    - filter
     - offlabel
+    - order
+    - page
+    - per_page
     - region
 EOT
 
@@ -21,8 +26,13 @@ EOT
     name            = string
     bot_fight_mode  = optional(bool)
     clearance_level = optional(string)
+    direction       = optional(string)
     ephemeral_id    = optional(bool)
+    filter          = optional(string)
     offlabel        = optional(bool)
+    order           = optional(string)
+    page            = optional(number)
+    per_page        = optional(number)
     region          = optional(string)
   }))
 }

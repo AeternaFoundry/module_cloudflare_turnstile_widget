@@ -22,6 +22,10 @@ output "turnstile_widgets_deployed_via" {
   description = "Map of deployed_via values across all turnstile_widgets, keyed the same as var.turnstile_widgets except keys with no deployed_via are omitted"
   value       = { for k, v in cloudflare_turnstile_widget.turnstile_widgets : k => v.deployed_via if v.deployed_via != null && length(v.deployed_via) > 0 }
 }
+output "turnstile_widgets_direction" {
+  description = "Map of direction values across all turnstile_widgets, keyed the same as var.turnstile_widgets except keys with no direction are omitted"
+  value       = { for k, v in cloudflare_turnstile_widget.turnstile_widgets : k => v.direction if v.direction != null && length(v.direction) > 0 }
+}
 output "turnstile_widgets_domains" {
   description = "Map of domains values across all turnstile_widgets, keyed the same as var.turnstile_widgets except keys with no domains are omitted"
   value       = { for k, v in cloudflare_turnstile_widget.turnstile_widgets : k => v.domains if v.domains != null && length(v.domains) > 0 }
@@ -29,6 +33,10 @@ output "turnstile_widgets_domains" {
 output "turnstile_widgets_ephemeral_id" {
   description = "Map of ephemeral_id values across all turnstile_widgets, keyed the same as var.turnstile_widgets except keys with no ephemeral_id are omitted"
   value       = { for k, v in cloudflare_turnstile_widget.turnstile_widgets : k => v.ephemeral_id if v.ephemeral_id != null }
+}
+output "turnstile_widgets_filter" {
+  description = "Map of filter values across all turnstile_widgets, keyed the same as var.turnstile_widgets except keys with no filter are omitted"
+  value       = { for k, v in cloudflare_turnstile_widget.turnstile_widgets : k => v.filter if v.filter != null && length(v.filter) > 0 }
 }
 output "turnstile_widgets_last_modified_via" {
   description = "Map of last_modified_via values across all turnstile_widgets, keyed the same as var.turnstile_widgets except keys with no last_modified_via are omitted"
@@ -49,6 +57,18 @@ output "turnstile_widgets_name" {
 output "turnstile_widgets_offlabel" {
   description = "Map of offlabel values across all turnstile_widgets, keyed the same as var.turnstile_widgets except keys with no offlabel are omitted"
   value       = { for k, v in cloudflare_turnstile_widget.turnstile_widgets : k => v.offlabel if v.offlabel != null }
+}
+output "turnstile_widgets_order" {
+  description = "Map of order values across all turnstile_widgets, keyed the same as var.turnstile_widgets except keys with no order are omitted"
+  value       = { for k, v in cloudflare_turnstile_widget.turnstile_widgets : k => v.order if v.order != null && length(v.order) > 0 }
+}
+output "turnstile_widgets_page" {
+  description = "Map of page values across all turnstile_widgets, keyed the same as var.turnstile_widgets except keys with no page are omitted"
+  value       = { for k, v in cloudflare_turnstile_widget.turnstile_widgets : k => v.page if v.page != null }
+}
+output "turnstile_widgets_per_page" {
+  description = "Map of per_page values across all turnstile_widgets, keyed the same as var.turnstile_widgets except keys with no per_page are omitted"
+  value       = { for k, v in cloudflare_turnstile_widget.turnstile_widgets : k => v.per_page if v.per_page != null }
 }
 output "turnstile_widgets_region" {
   description = "Map of region values across all turnstile_widgets, keyed the same as var.turnstile_widgets except keys with no region are omitted"
